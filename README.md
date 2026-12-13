@@ -50,21 +50,6 @@ Spring Boot calorie and macronutrient tracker developed with a strong Software Q
 
 ---
 
-## 💼 Experience
-
-- **Digital Channels Intern — VAKKO** (07/2026 – 08/2026) · QA/UAT, smoke testing, SAP Commerce Backoffice, SmartEdit, Jira, Excel, Power BI
-- **Software Department Intern — HAWK** (08/2025 – 09/2025) · PHP, JavaScript, MySQL, e-commerce development, testing, reporting, IT hardware support
-- **Events & Sponsorship Team Lead — Huawei Student Developers Türkiye** (08/2025 – 08/2026) · Event planning, sponsorship outreach, team coordination
-
----
-
 ## 🛠️ Stack
 
 **Backend & Web:** Python, FastAPI, Java, Spring Boot, C#, ASP.NET Core, JavaScript, TypeScript, PHP, React · **AI & Data:** RAG, LLMs, Semantic Search, Embeddings, Agentic Workflows, LoRA / QLoRA, NLP, Machine Learning, Deep Learning, Scikit-learn, TensorFlow/Keras, Pandas, NumPy · **Data & Infrastructure:** PostgreSQL, pgvector, MySQL, SQL Server, Redis, Git/GitHub, Docker, GitHub Actions, Render, Supabase · **Testing & Product:** Pytest, JUnit, Mockito, Selenium, JaCoCo, Postman, Swagger/OpenAPI, Excel, Power BI, Jira, Figma
-
----
-
-## 🏆 Highlights
-
-- **FinTech & AI-Focused Economy Çağrı Temel Special Award** — Istanbul Beykent University
-- **2nd Place — Hareketin Geleceği Fikir Maratonu** — Brisa
