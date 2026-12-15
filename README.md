@@ -1,55 +1,62 @@
-# Hi, I'm Mert Uğur 👋
+# Hi, I'm Mert Uğur
 
-**Software Engineer | Backend · AI/LLM · Software Testing · Data Analysis**
+**Software Engineer | Backend Development · AI/LLM · Software Testing · Data Analysis**
 
-Software Engineering graduate from **Istanbul Beykent University** with a **3.61/4.00 GPA**. I build backend systems, AI-powered applications, testing workflows, and data-driven products.
-
-📫 [Email](mailto:ugurmert323@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mertugur4416) · [Medium](https://medium.com/@mrtugur16)
+Software Engineering graduate from **Istanbul Beykent University** with a **3.61/4.00 GPA**. I develop backend systems, AI-powered applications, automated testing workflows, and data-driven solutions.
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
 ### 🍽️ [Tadimetre — AI-Powered Venue Review & Recommendation Platform](https://github.com/mertugur44/venue-review-platform)
 
-Full-stack platform for personal venue reviews and AI-powered recommendations based on real review content.
+Full-stack platform for venue reviews and AI-powered recommendations grounded in actual review content.
 
-- RAG, **Semantic Search, pgvector, Tool/Function Calling, Agentic Workflow**
-- Multi-user **RBAC**, admin/editor workflows, multi-review support, Redis rate limiting
-- **495 backend tests**, CI checks, database migrations, and production deployment
-- **React, TypeScript, FastAPI, PostgreSQL, Docker Compose, GitHub Actions, Cloudflare Workers AI**
+- **RAG, Semantic Search, pgvector, Tool Calling, Agentic Workflow**
+- Multi-user RBAC, editorial workflows, duplicate detection, Redis rate limiting
+- **495 backend tests**, automated migrations, CI, and production deployment
+- React, TypeScript, FastAPI, PostgreSQL, Docker, Cloudflare Workers AI
 
-🌐 [tadimetre.com](https://tadimetre.com/)
+**Live:** [tadimetre.com](https://tadimetre.com/)
+
+### 🛡️ [MU Sigorta — Insurance Operations & Reporting System](https://github.com/mertugur44/insurance-operations-reporting-system)
+
+Insurance operations platform integrating legacy services, business process automation, financial reporting, and AI-powered operational analysis.
+
+- **SOAP, WSDL, Oracle, PL/SQL, Spring Batch, Excel/PDF Reporting**
+- Multi-Agent System, Spring AI, Tool Calling, evidence-based analysis
+- **113 automated tests passed, 30/30 live LLM evaluation**
+- Java, Spring Boot, Flyway, SoapUI, JasperReports, Apache POI, GitHub Actions
 
 ### 📈 [AI-Powered Financial Analysis Platform](https://github.com/mertugur44/financial-ai-analysis-platform)
 
-Capstone project combining market tracking, technical analysis, portfolio management, forum features, trade journaling, and a Turkish AI finance assistant.
+Financial analysis platform combining market visualization, technical indicators, portfolio management, trade journaling, and a Turkish AI assistant.
 
-- Fine-tuned **Qwen2.5-0.5B-Instruct** with **LoRA / QLoRA** and integrated an **OpenAI API fallback**
+- **Qwen2.5-0.5B-Instruct, LoRA / QLoRA Fine-Tuning, Natural Language Processing**
 - **17 test scenarios** and a **150-participant persona study**
-- **React, Spring Boot, FastAPI, SQL Server, Binance API**
+- React, Spring Boot, FastAPI, SQL Server, Binance API
 
-🌐 [kriptotufan.com](https://kriptotufan.com/)
+**Live:** [kriptotufan.com](https://kriptotufan.com/)
 
-### 🧠 [Financial News NLP Classification](https://github.com/mertugur44/financial-news-nlp-classification)
+### 🧠 [Financial News Classification with NLP](https://github.com/mertugur44/financial-news-nlp-classification)
 
-Financial sentiment classification using Machine Learning and Deep Learning.
+Financial sentiment classification using natural language processing, machine learning, and deep learning.
 
 - **4,845 financial news records**
-- Compared **5 Machine Learning + 5 Deep Learning models**
-- ANN result: **91.46% accuracy · 91.37% F1-score**
-- Co-authored an academic paper based on the study
-
-### 🧪 [DietCok — Calorie & Nutrition Tracker](https://github.com/mertugur44/dietcok-spring-boot-calorie-tracker)
-
-Spring Boot calorie and macronutrient tracker developed with a strong Software Quality Assurance and Testing focus.
-
-- **40 automated tests**
-- **70.72% line coverage**
-- **Java 17, Spring Boot, MySQL, JUnit, Mockito, Selenium, JaCoCo**
+- Comparative evaluation of 5 machine learning and 5 deep learning models
+- ANN model: **91.46% accuracy · 91.37% F1-score**
+- Python, Scikit-learn, TensorFlow, Keras, TF-IDF, SMOTE, PCA
 
 ---
 
-## 🛠️ Stack
+## Technology Stack
 
-**Backend & Web:** Python, FastAPI, Java, Spring Boot, C#, ASP.NET Core, JavaScript, TypeScript, PHP, React · **AI & Data:** RAG, LLMs, Semantic Search, Embeddings, Agentic Workflows, LoRA / QLoRA, NLP, Machine Learning, Deep Learning, Scikit-learn, TensorFlow/Keras, Pandas, NumPy · **Data & Infrastructure:** PostgreSQL, pgvector, MySQL, SQL Server, Redis, Git/GitHub, Docker, GitHub Actions, Render, Supabase · **Testing & Product:** Pytest, JUnit, Mockito, Selenium, JaCoCo, Postman, Swagger/OpenAPI, Excel, Power BI, Jira, Figma
+| Area | Technologies & Methods |
+| --- | --- |
+| Backend & Web | Java, Spring Boot, Python, FastAPI, C#, ASP.NET Core, PHP, React, JavaScript, TypeScript |
+| AI & Machine Learning | LLMs, RAG, Semantic Search, Embeddings, Multi-Agent Systems, Tool Calling, Spring AI, LoRA / QLoRA, NLP, Scikit-learn, TensorFlow, Keras |
+| Database & Data Analysis | Oracle, PL/SQL, PostgreSQL, pgvector, MySQL, SQL Server, SQLite, Apache Spark, Pandas, NumPy |
+| Integration & Reporting | REST API, SOAP, WSDL, XML, XSD, Spring Batch, JasperReports, Apache POI |
+| Testing & Quality Assurance | JUnit, Mockito, Pytest, Selenium, JaCoCo, SoapUI, Postman, Swagger/OpenAPI, LLM Evaluation |
+| DevOps & Infrastructure | Git, GitHub, Docker, Docker Compose, GitHub Actions, Flyway, Alembic, Redis, Render, Supabase |
+| Business & Product Tools | Excel, Power BI, Jira, Figma, SAP Commerce Backoffice, SAP Commerce SmartEdit |
