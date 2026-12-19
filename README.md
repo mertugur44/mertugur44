@@ -38,15 +38,6 @@ Financial analysis platform combining market visualization, technical indicators
 
 **Live:** [kriptotufan.com](https://kriptotufan.com/)
 
-### 🧠 [Financial News Classification with NLP](https://github.com/mertugur44/financial-news-nlp-classification)
-
-Financial sentiment classification using natural language processing, machine learning, and deep learning.
-
-- **4,845 financial news records**
-- Comparative evaluation of 5 machine learning and 5 deep learning models
-- ANN model: **91.46% accuracy · 91.37% F1-score**
-- Python, Scikit-learn, TensorFlow, Keras, TF-IDF, SMOTE, PCA
-
 ---
 
 ## Technology Stack
