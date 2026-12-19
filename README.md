@@ -36,6 +36,7 @@ Financial analysis platform combining market visualization, technical indicators
 - React, Spring Boot, FastAPI, SQL Server, Binance API
 
 **Live:** [kriptotufan.com](https://kriptotufan.com/)
+
 ---
 ## Technology Stack
 
