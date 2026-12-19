@@ -3,6 +3,7 @@
 **Software Engineer | Backend Development · AI/LLM · Software Testing · Data Analysis**
 
 Software Engineering graduate from **Istanbul Beykent University** with a **3.61/4.00 GPA**. I develop backend systems, AI-powered applications, automated testing workflows, and data-driven solutions.
+
 ---
 ## Featured Projects
 
